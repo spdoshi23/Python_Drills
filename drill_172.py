@@ -14,5 +14,3 @@ def game():
     print(score)
 
 game()
-
-#this was an output predicting drill
