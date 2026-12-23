@@ -30,18 +30,3 @@ print("Total Employees:", Employee.employee_count)
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
