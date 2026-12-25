@@ -6,12 +6,9 @@ class Employee:
         self.department = department
 
     @classmethod
-    def from_list(cls, list):
-        name = list[0]
-        employee_id = list[1]
-        salary = list[2]
-        department = list[3]
-        return cls(name, employee_id, salary, department)
+    def from_list(cls, data):
+        name, employee_id, salary, department = data
+        return cls(name, int(employee_id), float(salary), department)
 
 employee_data = ["Rohan", 101, 45000, "Engineering"]
 o1 = Employee.from_list(employee_data)
